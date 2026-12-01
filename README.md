@@ -35,6 +35,12 @@ limitations under the License.
 
 > [Normal][normal-distribution] distribution [standard deviation][standard-deviation].
 
+<section class="intro">
+
+</section>
+
+<!-- /.intro -->
+
 <!-- Package usage documentation. -->
 
 <section class="installation">
