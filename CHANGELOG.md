@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-01)
+## Unreleased (2026-12-09)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`8d9dd01`](https://github.com/stdlib-js/stdlib/commit/8d9dd0120158fa0b779cd117c9c8db7e4f865fc4) - **docs:** add missing intro section comment [(#17050)](https://github.com/stdlib-js/stdlib/pull/17050) _(by Philipp Burckhardt)_
 -   [`da86958`](https://github.com/stdlib-js/stdlib/commit/da86958e313ae3353955461406a71a86598ee0dd) - **docs:** add missing intro section [(#17015)](https://github.com/stdlib-js/stdlib/pull/17015) _(by Kartik)_
 -   [`7ff87de`](https://github.com/stdlib-js/stdlib/commit/7ff87de78356695ad4ac8cb19f525aed2f3e7127) - **test:** migrate `stats/base/dists/normal/stdev` to ULP-based assertions [(#15312)](https://github.com/stdlib-js/stdlib/pull/15312) _(by Athan Reines)_
 -   [`36ee366`](https://github.com/stdlib-js/stdlib/commit/36ee366130c07464017ccf0b49b9645a8f644a5f) - **chore:** clean-up [(#13539)](https://github.com/stdlib-js/stdlib/pull/13539) _(by Philipp Burckhardt)_
